@@ -6,7 +6,7 @@ import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
 import java.awt.*;
 
-public class BookPanel extends JPanel {
+public class BookPanel extends JPanel { // 
     private final BookDAO dao = new BookDAO();
     private final JTextField id = Theme.field(10), title = Theme.field(18), author = Theme.field(15),
         category = Theme.field(12), quantity = Theme.field(6), search = Theme.field(18);
